@@ -1,0 +1,9 @@
+{
+  "name": "NeuroState Live",
+  "description": "A high-performance biofeedback dashboard that uses Web Bluetooth and Kalman Filters to track real-time physiological stress states.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "bluetooth"
+  ]
+}
